@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'Servicii/auth_service.dart';
+import '../servicii/auth_service.dart';
 
 class SignUpPage extends StatefulWidget {
   const SignUpPage({super.key});

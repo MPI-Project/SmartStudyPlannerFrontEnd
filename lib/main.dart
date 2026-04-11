@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'view/signup_page.dart';
+import 'package:flutter_application_1/view/login_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -61,7 +63,10 @@ class WelcomePage extends StatelessWidget {
               height: 55,
               child: ElevatedButton(
                 onPressed: () {
-                  print("Navigare către Login");
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => const LoginPage()),
+                  );
                 },
                 style: ElevatedButton.styleFrom(
                   backgroundColor: Colors.deepPurple,
@@ -82,7 +87,10 @@ class WelcomePage extends StatelessWidget {
               height: 55,
               child: OutlinedButton(
                 onPressed: () {
-                  print("Navigare către Signup");
+                  Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const SignUpPage()),
+                );
                 },
                 style: OutlinedButton.styleFrom(
                   side: const BorderSide(color: Colors.deepPurple, width: 2),
